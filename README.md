@@ -1,3 +1,4 @@
+вывод денег с mexc на карту
 # Electrum-PEP
 
 Electrum-PEP is an independent Windows desktop wallet for Pepecoin (PEP) mainnet. It uses Python, Qt and components from the Electrum Bitcoin wallet. It connects to Pepecoin Electrum servers over TLS. The server supplies history and confirmations. The wallet checks the network genesis and does not independently validate the full header chain for each transaction.
